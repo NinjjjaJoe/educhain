@@ -1,0 +1,27 @@
+{
+  "name": "educhain",
+  "version": "1.0.0",
+  "description": "Decentralized education credentials and academic records platform",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy:local": "hardhat run scripts/deploy.ts --network localhost",
+    "deploy:sepolia": "hardhat run scripts/deploy.ts --network baseSepolia",
+    "deploy:base": "hardhat run scripts/deploy.ts --network base",
+    "verify": "hardhat verify",
+    "node": "hardhat node"
+  },
+  "keywords": ["education", "credentials", "blockchain", "NFT", "academic"],
+  "author": "NinjjjaBot",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ethers": "^4.0.4",
+    "@nomicfoundation/hardhat-toolbox": "^6.1.0",
+    "@openzeppelin/contracts": "^5.4.0",
+    "@types/node": "^22.19.11",
+    "dotenv": "^17.3.1",
+    "ethers": "^6.16.0",
+    "hardhat": "^3.1.9",
+    "typescript": "~5.8.0"
+  }
+}
